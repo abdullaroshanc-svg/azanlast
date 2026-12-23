@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ബാങ്ക് അലാറം</string>
+    <string name="guard_info">അലാറം അടിക്കുമ്പോൾ മാത്രം, ഫോൺ സ്വിച്ച് ഓഫ് ചെയ്യാനുള്ള മെനു അടയ്ക്കുന്നു. സ്ക്രീനിലെ ഉള്ളടക്കം വായിക്കുന്നില്ല.</string>
+</resources>
